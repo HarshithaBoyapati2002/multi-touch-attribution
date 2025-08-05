@@ -1,0 +1,1001 @@
+user_id,touchpoints,converted
+1,Google > Google > Google > Facebook > Facebook,0
+2,Google > Facebook > Email > Facebook,0
+3,Google > Direct,0
+4,Google > Facebook > Referral > Facebook,1
+5,Referral > Direct > Facebook > Facebook,0
+6,Referral > Direct > Facebook > Facebook > Google,1
+7,Facebook > Google > Google > Referral,1
+8,Facebook > Google > Google > Email,1
+9,Facebook > Email > Direct,1
+10,Facebook > Referral > Google > Email,0
+11,Facebook > Facebook > Email > Google > Referral,0
+12,Facebook > Facebook > Email,0
+13,Google,1
+14,Facebook > Email,1
+15,Google > Referral > Facebook > Facebook,1
+16,Direct > Google > Facebook,1
+17,Facebook > Facebook > Google > Facebook,1
+18,Google > Email > Facebook,1
+19,Facebook > Google > Facebook > Direct,1
+20,Facebook > Email > Facebook,1
+21,Google,1
+22,Direct > Facebook > Google > Google,1
+23,Direct,0
+24,Referral > Google > Referral,0
+25,Facebook > Facebook,0
+26,Referral,1
+27,Google > Email > Google > Facebook,1
+28,Facebook > Referral > Google > Email,1
+29,Facebook,1
+30,Direct > Google > Facebook > Google,1
+31,Facebook > Google > Direct > Direct,0
+32,Google,0
+33,Email > Referral > Google,1
+34,Email,1
+35,Facebook > Email > Email > Facebook > Referral,1
+36,Email,1
+37,Google > Facebook > Facebook,0
+38,Google > Facebook > Email,1
+39,Facebook > Facebook > Google,0
+40,Facebook > Facebook > Google,1
+41,Google,0
+42,Direct > Google > Facebook,0
+43,Facebook > Google,1
+44,Facebook > Facebook,0
+45,Google > Facebook > Google,1
+46,Referral > Google > Google > Email > Facebook,0
+47,Facebook > Referral,1
+48,Email > Google > Email > Email > Email,0
+49,Google > Google > Google > Referral,1
+50,Google,1
+51,Referral > Facebook > Email > Google > Email,1
+52,Google > Facebook > Facebook > Email,0
+53,Referral > Google > Google > Email > Google,1
+54,Facebook > Facebook > Facebook > Email > Referral,1
+55,Facebook > Google,1
+56,Direct,1
+57,Direct > Google > Google > Google > Google,1
+58,Email > Direct,0
+59,Facebook > Facebook,0
+60,Google > Referral > Referral > Facebook > Direct,1
+61,Google,1
+62,Facebook,0
+63,Facebook,1
+64,Google,0
+65,Direct > Google,0
+66,Direct > Email > Google > Facebook,1
+67,Email > Google > Facebook > Google,0
+68,Referral > Referral > Referral > Facebook,1
+69,Facebook,1
+70,Google > Direct,1
+71,Google > Referral > Google > Referral,1
+72,Google > Referral,0
+73,Referral > Facebook > Google,1
+74,Google > Google > Referral > Facebook > Facebook,1
+75,Referral,1
+76,Google,1
+77,Direct,1
+78,Google > Direct,1
+79,Facebook > Facebook > Facebook > Facebook > Email,1
+80,Google,1
+81,Facebook > Google,0
+82,Facebook > Google,0
+83,Google > Google > Facebook,1
+84,Direct,1
+85,Google > Google,1
+86,Referral > Google > Facebook > Facebook > Google,1
+87,Facebook > Facebook,1
+88,Facebook,1
+89,Google > Google > Facebook > Direct,1
+90,Facebook > Google,1
+91,Facebook > Direct > Google > Facebook > Email,0
+92,Google > Referral > Google,1
+93,Google,1
+94,Direct,1
+95,Facebook > Google > Facebook > Facebook,0
+96,Facebook > Email > Google > Google > Referral,0
+97,Google,1
+98,Google > Referral > Facebook > Email,0
+99,Facebook > Facebook,0
+100,Email > Google > Google > Google > Facebook,1
+101,Google > Facebook,0
+102,Direct,1
+103,Google > Referral > Facebook,0
+104,Referral > Direct > Facebook,0
+105,Google > Facebook,1
+106,Facebook,0
+107,Facebook > Facebook > Google > Facebook > Google,0
+108,Direct > Facebook > Facebook > Google > Referral,1
+109,Referral > Facebook > Email,1
+110,Facebook > Referral > Facebook,1
+111,Google > Referral > Google > Facebook > Facebook,1
+112,Referral,1
+113,Referral > Google > Facebook > Referral,1
+114,Facebook > Facebook > Google > Facebook > Facebook,1
+115,Email > Email > Google > Referral,1
+116,Referral,1
+117,Email > Google > Google,1
+118,Google,1
+119,Google > Facebook > Google > Email > Direct,1
+120,Referral > Google > Google > Email > Google,1
+121,Facebook > Google > Google,1
+122,Direct > Direct > Google > Facebook > Email,0
+123,Facebook > Facebook > Direct > Facebook,0
+124,Facebook > Facebook > Facebook > Email > Referral,0
+125,Google > Email > Google,1
+126,Email > Google > Email > Referral,1
+127,Email > Google > Referral > Facebook > Facebook,1
+128,Facebook > Referral > Google,1
+129,Facebook > Direct > Facebook > Facebook,1
+130,Google > Google > Direct > Facebook > Email,1
+131,Facebook > Referral > Facebook,1
+132,Facebook > Direct > Facebook > Direct > Google,0
+133,Facebook > Google > Google,1
+134,Referral > Google,0
+135,Referral > Facebook > Referral > Google > Facebook,1
+136,Google > Direct,0
+137,Google > Google > Facebook,1
+138,Facebook > Referral > Email > Google > Google,0
+139,Referral > Facebook > Email > Email,1
+140,Facebook > Email > Email > Referral > Email,1
+141,Facebook > Google,0
+142,Facebook > Google > Google > Google > Facebook,1
+143,Email > Referral > Facebook,1
+144,Email > Direct,1
+145,Facebook,1
+146,Google > Google > Referral,0
+147,Facebook,0
+148,Facebook,1
+149,Google > Email,1
+150,Referral,1
+151,Referral,1
+152,Google > Google > Facebook,1
+153,Facebook > Referral > Email > Direct > Facebook,0
+154,Google > Google,0
+155,Referral > Facebook > Google,1
+156,Google > Google > Facebook,1
+157,Facebook > Google > Google > Referral > Google,0
+158,Facebook,0
+159,Email,1
+160,Facebook > Facebook > Google,0
+161,Email > Referral,1
+162,Google > Email > Referral,1
+163,Referral > Google > Referral,1
+164,Google > Google > Email,0
+165,Facebook > Direct > Facebook,1
+166,Direct > Email > Referral,1
+167,Facebook > Facebook,1
+168,Google > Referral > Facebook > Facebook > Google,0
+169,Facebook > Direct,1
+170,Email > Facebook > Google > Email,0
+171,Direct > Facebook > Facebook > Direct > Google,1
+172,Email > Google,0
+173,Email,1
+174,Email > Facebook > Facebook > Facebook,1
+175,Google > Facebook,0
+176,Direct > Google > Facebook > Facebook,0
+177,Direct > Facebook > Email,1
+178,Facebook > Email > Google > Facebook > Facebook,0
+179,Direct > Email > Facebook > Direct,0
+180,Google > Google > Facebook > Email,1
+181,Facebook > Referral > Direct > Facebook,0
+182,Email > Email,1
+183,Facebook > Facebook,0
+184,Facebook > Google > Referral,1
+185,Facebook > Facebook > Email,1
+186,Referral > Google,1
+187,Google > Facebook > Facebook > Google,1
+188,Direct,1
+189,Facebook > Email,0
+190,Referral,1
+191,Email > Google > Facebook,1
+192,Facebook > Facebook > Google > Direct > Email,1
+193,Google > Facebook > Facebook,0
+194,Direct,1
+195,Google > Google > Email > Direct,0
+196,Google,1
+197,Google,0
+198,Email > Email > Email > Google,1
+199,Facebook > Facebook,0
+200,Referral,1
+201,Facebook > Email > Facebook > Google,1
+202,Email > Google > Google > Email,0
+203,Google > Facebook,1
+204,Google > Email > Google > Google,0
+205,Facebook > Referral,1
+206,Google > Email > Facebook > Facebook > Google,1
+207,Facebook > Direct,1
+208,Facebook > Referral > Google > Google > Facebook,0
+209,Google > Facebook > Google > Email,1
+210,Facebook > Google > Facebook > Email > Direct,1
+211,Facebook > Email > Google,1
+212,Email > Direct > Facebook > Google,0
+213,Facebook,1
+214,Facebook,1
+215,Direct > Referral > Google > Referral,1
+216,Google,0
+217,Google,0
+218,Google > Google,1
+219,Google > Facebook > Google > Referral > Email,0
+220,Facebook > Google > Referral > Referral > Direct,0
+221,Facebook > Direct,1
+222,Google,1
+223,Google > Facebook > Direct > Facebook,1
+224,Google > Email > Referral > Facebook,1
+225,Email > Facebook > Direct > Facebook,1
+226,Facebook > Email > Facebook > Facebook > Direct,1
+227,Email > Direct > Google > Facebook > Google,1
+228,Referral > Referral > Facebook > Google,0
+229,Facebook > Facebook > Email > Facebook,1
+230,Google > Facebook > Email > Google,1
+231,Referral > Google,0
+232,Facebook,0
+233,Facebook > Google > Facebook > Direct,0
+234,Referral > Google,0
+235,Facebook > Facebook > Google > Referral > Referral,1
+236,Direct > Google > Email > Referral > Direct,0
+237,Email > Google,1
+238,Facebook > Email > Facebook > Google > Google,0
+239,Facebook > Email > Facebook > Google,0
+240,Email > Google > Referral > Email,0
+241,Email,1
+242,Email > Google > Facebook,1
+243,Facebook > Email > Facebook,1
+244,Google > Facebook > Google > Google,0
+245,Google > Facebook,0
+246,Email > Facebook > Facebook > Facebook,1
+247,Facebook > Email > Direct > Referral > Facebook,1
+248,Google > Email > Facebook,1
+249,Google > Email > Google > Email,1
+250,Google > Facebook > Google > Referral,1
+251,Email > Google > Direct > Facebook,1
+252,Direct > Referral > Google > Facebook > Direct,1
+253,Google > Google > Google > Google,1
+254,Google > Referral > Google > Facebook,1
+255,Facebook > Google > Facebook > Google,1
+256,Facebook > Email > Direct > Email,1
+257,Facebook > Facebook,0
+258,Google > Direct > Facebook > Email > Referral,0
+259,Referral > Direct > Email,1
+260,Facebook > Referral > Facebook,0
+261,Referral > Facebook > Email,0
+262,Google > Facebook > Google > Google > Google,1
+263,Google,0
+264,Google > Google,1
+265,Facebook > Facebook > Google,0
+266,Facebook > Google > Google > Facebook > Facebook,1
+267,Facebook > Google > Referral > Email,1
+268,Email,1
+269,Google > Facebook > Google > Google,0
+270,Google,1
+271,Google > Referral > Facebook > Direct > Email,1
+272,Google > Referral > Google,1
+273,Email > Google > Direct > Referral,0
+274,Google > Google > Google,1
+275,Referral > Facebook > Google > Facebook,1
+276,Google,0
+277,Direct,1
+278,Google,0
+279,Google > Google > Google > Google,0
+280,Google > Direct > Direct,1
+281,Google,1
+282,Email > Referral > Google > Google > Google,0
+283,Email > Facebook > Email > Facebook,0
+284,Direct > Facebook > Google,1
+285,Referral > Facebook > Google,1
+286,Email,1
+287,Facebook,0
+288,Facebook,0
+289,Google > Facebook,1
+290,Direct,0
+291,Facebook > Google > Email > Facebook > Referral,1
+292,Direct > Facebook,1
+293,Google > Direct > Email,1
+294,Email > Referral > Google,0
+295,Google > Facebook > Facebook > Email > Email,0
+296,Direct > Email > Google > Email,0
+297,Email > Facebook,1
+298,Email > Referral,1
+299,Google > Facebook > Google > Referral,1
+300,Email > Email > Facebook > Google,1
+301,Google > Email,1
+302,Facebook > Direct > Direct > Google > Google,1
+303,Facebook > Direct > Referral > Facebook > Email,1
+304,Facebook,1
+305,Facebook > Facebook,0
+306,Direct > Google > Google > Referral,1
+307,Direct > Referral > Facebook,1
+308,Google > Facebook > Google,0
+309,Referral,0
+310,Facebook > Facebook > Google > Email > Google,0
+311,Facebook > Referral > Referral > Google,0
+312,Facebook > Google > Facebook > Facebook,1
+313,Email,0
+314,Referral > Email > Facebook,0
+315,Facebook,1
+316,Google > Google > Facebook > Google,0
+317,Referral > Direct > Facebook,0
+318,Email > Direct,1
+319,Google > Facebook > Email,0
+320,Facebook > Google,1
+321,Facebook > Referral,0
+322,Referral,0
+323,Facebook,1
+324,Facebook > Google > Facebook,0
+325,Google > Referral > Direct > Facebook,1
+326,Facebook > Facebook > Referral > Facebook > Direct,0
+327,Facebook > Google > Google > Google,0
+328,Google > Referral > Referral > Email,0
+329,Facebook > Referral > Email,1
+330,Facebook > Facebook > Google,1
+331,Facebook > Facebook > Referral,1
+332,Google > Facebook,1
+333,Facebook > Direct > Google > Email > Google,0
+334,Email > Facebook > Google,1
+335,Facebook > Google,0
+336,Google,0
+337,Email > Referral > Facebook > Facebook,0
+338,Google > Referral > Facebook > Facebook,1
+339,Google > Facebook > Facebook > Direct > Google,0
+340,Google > Google > Facebook,1
+341,Facebook > Direct > Facebook > Google > Google,1
+342,Facebook > Facebook,1
+343,Email > Referral,1
+344,Facebook > Google > Direct > Google,0
+345,Direct > Google > Email > Facebook > Direct,1
+346,Email > Referral > Email > Facebook > Google,1
+347,Email,1
+348,Google > Email > Referral > Google,1
+349,Referral > Direct > Referral > Google > Referral,0
+350,Facebook > Facebook > Google > Facebook,1
+351,Facebook > Direct,0
+352,Google > Direct,0
+353,Google > Google > Facebook > Google,0
+354,Google > Referral > Email > Facebook,0
+355,Google,1
+356,Facebook > Google,0
+357,Facebook > Facebook > Facebook,0
+358,Referral > Google,1
+359,Google > Email > Facebook,0
+360,Facebook > Referral > Google,0
+361,Email,1
+362,Facebook > Google,1
+363,Facebook > Facebook > Facebook > Google,0
+364,Google > Google > Google,1
+365,Direct > Google > Email,1
+366,Google > Direct,0
+367,Email,1
+368,Direct > Facebook > Google > Email,1
+369,Google > Direct > Facebook > Facebook > Facebook,1
+370,Google,0
+371,Direct,1
+372,Facebook > Email > Direct > Facebook > Referral,0
+373,Email > Facebook,1
+374,Email,1
+375,Facebook > Referral,0
+376,Facebook > Facebook > Google > Google > Facebook,0
+377,Google > Google,0
+378,Google > Google > Facebook > Google > Facebook,0
+379,Email > Facebook,0
+380,Facebook,1
+381,Referral > Direct > Google,0
+382,Facebook > Google > Facebook,1
+383,Direct,1
+384,Google > Google > Google,1
+385,Referral,1
+386,Google > Direct > Direct > Google > Facebook,1
+387,Google,1
+388,Facebook > Email > Facebook,1
+389,Direct > Referral,1
+390,Google > Direct,1
+391,Google,1
+392,Email > Facebook > Direct > Email > Google,1
+393,Email > Facebook > Google,0
+394,Facebook > Google > Email > Facebook > Google,1
+395,Google > Google,1
+396,Facebook,0
+397,Email,1
+398,Referral > Google > Facebook > Direct,1
+399,Facebook > Google > Facebook,1
+400,Email > Facebook,1
+401,Facebook > Direct > Email > Email > Google,1
+402,Email > Email > Direct > Referral > Facebook,1
+403,Email > Email > Google > Direct > Referral,1
+404,Google > Facebook > Facebook > Email,0
+405,Google > Referral > Facebook > Referral,0
+406,Email,1
+407,Google > Referral > Facebook,1
+408,Google > Email > Facebook > Google > Google,1
+409,Facebook > Google > Google > Facebook,1
+410,Facebook > Email,1
+411,Referral,0
+412,Referral > Facebook > Facebook > Email > Google,1
+413,Email > Facebook > Facebook > Email,1
+414,Google > Facebook > Email,1
+415,Facebook > Email > Direct > Google > Google,0
+416,Referral,0
+417,Google > Google > Google > Direct,1
+418,Google > Facebook,0
+419,Google,1
+420,Direct > Google > Facebook > Google,1
+421,Google > Email > Google,1
+422,Google,0
+423,Google > Direct > Facebook > Email,0
+424,Facebook > Facebook > Google > Referral,1
+425,Email,1
+426,Facebook > Google > Google,1
+427,Email > Google > Google > Google,1
+428,Facebook > Email > Referral,0
+429,Google > Facebook > Facebook,1
+430,Facebook > Facebook,1
+431,Google > Facebook,0
+432,Facebook > Google > Google > Email > Facebook,0
+433,Facebook > Facebook > Email > Email > Facebook,0
+434,Google > Facebook > Referral > Referral,1
+435,Direct > Direct > Facebook > Google > Direct,0
+436,Referral > Google > Facebook,1
+437,Facebook > Direct > Google > Facebook,0
+438,Google > Facebook > Direct,0
+439,Referral,1
+440,Google > Google > Google,1
+441,Facebook > Email > Google,1
+442,Email > Google,1
+443,Referral > Referral > Email > Facebook > Google,1
+444,Facebook > Google,1
+445,Google > Facebook > Facebook,0
+446,Facebook > Facebook > Google > Facebook,0
+447,Google > Google > Google > Facebook > Facebook,1
+448,Google > Facebook > Email > Google > Facebook,1
+449,Facebook > Email > Google > Google,1
+450,Facebook,1
+451,Google > Direct,1
+452,Google,0
+453,Email > Google > Email > Google,1
+454,Facebook > Facebook > Facebook > Google,1
+455,Facebook > Email > Direct > Google,0
+456,Facebook > Facebook > Google,1
+457,Google,1
+458,Facebook > Direct > Email,1
+459,Referral > Facebook > Referral > Facebook,1
+460,Email > Google > Google > Facebook > Google,1
+461,Email > Facebook > Google,0
+462,Facebook > Facebook > Google > Email > Google,1
+463,Google > Google,1
+464,Direct > Facebook > Google > Direct > Direct,1
+465,Facebook,0
+466,Google > Facebook > Referral > Email > Google,1
+467,Direct > Email > Email > Facebook > Facebook,1
+468,Email > Direct > Direct > Google,1
+469,Google,1
+470,Google > Referral,0
+471,Email > Facebook,0
+472,Facebook > Google > Facebook,1
+473,Google,1
+474,Email > Google > Google > Email,1
+475,Facebook,1
+476,Google > Email > Google,1
+477,Email > Referral > Facebook > Email > Google,1
+478,Email > Facebook > Facebook > Referral,1
+479,Facebook > Google > Google > Google,0
+480,Facebook > Referral,1
+481,Email > Referral,1
+482,Facebook > Direct > Google > Facebook > Facebook,0
+483,Facebook,1
+484,Referral > Email,1
+485,Referral > Google,1
+486,Referral > Facebook,0
+487,Google > Direct > Direct,1
+488,Email > Referral > Email,0
+489,Google > Email > Direct,0
+490,Direct > Google > Google > Google > Facebook,1
+491,Facebook > Google > Direct > Facebook > Direct,0
+492,Facebook > Google,0
+493,Google > Referral > Facebook > Direct,1
+494,Facebook > Facebook > Facebook > Google > Facebook,0
+495,Email > Google > Facebook > Facebook,1
+496,Referral > Facebook > Google > Google,0
+497,Facebook > Google > Google,1
+498,Facebook > Referral > Google,1
+499,Referral > Facebook,0
+500,Email > Direct,1
+501,Facebook > Facebook > Referral > Email > Direct,1
+502,Google > Facebook > Referral > Facebook > Direct,0
+503,Facebook > Facebook,1
+504,Google > Facebook > Referral > Google > Google,0
+505,Facebook > Google,1
+506,Facebook,0
+507,Facebook > Facebook > Email > Facebook > Direct,0
+508,Facebook > Google > Google > Facebook,1
+509,Google > Google,1
+510,Facebook,1
+511,Facebook,0
+512,Google > Google > Google > Email,0
+513,Email > Referral,1
+514,Google,1
+515,Google > Google > Facebook,1
+516,Referral > Referral > Google > Google > Direct,1
+517,Facebook,1
+518,Email > Google > Google,1
+519,Google > Referral > Google > Facebook,1
+520,Facebook > Email > Google > Referral > Google,0
+521,Referral > Facebook > Direct > Email > Direct,0
+522,Facebook > Email > Google > Google,1
+523,Google > Google > Email > Facebook > Facebook,1
+524,Google > Facebook > Facebook,1
+525,Facebook,1
+526,Referral > Facebook > Facebook > Google,0
+527,Facebook,0
+528,Google > Google > Facebook > Facebook,0
+529,Facebook > Email > Google,1
+530,Referral > Facebook,1
+531,Google > Email > Google > Email > Facebook,1
+532,Direct > Email > Facebook > Email > Google,0
+533,Direct > Google > Google,1
+534,Facebook,0
+535,Google > Facebook > Direct,0
+536,Google > Email > Google,1
+537,Referral > Facebook > Facebook > Facebook > Google,1
+538,Facebook > Email > Google > Direct,0
+539,Facebook > Email > Google,1
+540,Email,0
+541,Google > Direct > Email > Facebook,1
+542,Referral > Facebook > Google > Email > Google,1
+543,Google > Google > Google,0
+544,Facebook > Referral > Direct,1
+545,Direct > Google > Facebook > Referral > Referral,1
+546,Email > Google,1
+547,Google,0
+548,Direct > Direct > Email > Facebook,1
+549,Google > Google > Google > Google,1
+550,Google,1
+551,Email > Facebook > Facebook > Referral > Facebook,1
+552,Facebook,0
+553,Facebook > Facebook > Google,0
+554,Facebook > Facebook > Email > Direct,0
+555,Referral,1
+556,Google > Google > Email > Google > Google,1
+557,Referral > Google > Google > Google,1
+558,Google > Email,0
+559,Google,0
+560,Direct > Direct > Google > Referral,1
+561,Facebook > Google > Facebook > Facebook > Facebook,1
+562,Facebook > Google,1
+563,Google > Google > Facebook > Facebook > Email,1
+564,Facebook,0
+565,Email > Facebook > Facebook > Email > Email,1
+566,Google > Direct > Facebook,0
+567,Facebook > Facebook > Google > Referral,1
+568,Email > Google,0
+569,Google,0
+570,Facebook > Facebook > Google > Facebook > Referral,1
+571,Google > Direct > Google > Google,0
+572,Facebook > Google > Google,0
+573,Facebook > Facebook > Email > Facebook,1
+574,Email,1
+575,Direct,1
+576,Google > Facebook > Facebook > Google,1
+577,Facebook > Google > Email,0
+578,Email > Facebook > Google,1
+579,Google > Referral > Referral > Facebook,1
+580,Facebook > Direct > Facebook > Email,1
+581,Google > Facebook > Facebook,1
+582,Google > Google > Facebook > Google > Facebook,1
+583,Facebook > Google > Google > Facebook > Referral,1
+584,Referral,1
+585,Direct > Facebook > Facebook > Google > Facebook,0
+586,Facebook > Facebook > Referral > Direct,1
+587,Google,1
+588,Google > Facebook > Referral > Google > Google,1
+589,Direct > Email > Email > Facebook > Facebook,0
+590,Google,1
+591,Direct > Facebook > Email > Direct > Referral,0
+592,Facebook > Email > Facebook > Facebook > Facebook,1
+593,Direct > Facebook > Referral > Facebook > Direct,0
+594,Direct,0
+595,Facebook,0
+596,Direct,1
+597,Facebook,1
+598,Facebook > Google > Email > Facebook,0
+599,Facebook > Facebook > Facebook > Email > Email,0
+600,Referral > Facebook > Google,1
+601,Direct > Facebook > Google > Google > Google,0
+602,Direct > Google > Google,0
+603,Google > Facebook > Google,0
+604,Google > Facebook,1
+605,Facebook > Direct,1
+606,Email > Direct > Email > Google,1
+607,Google > Google > Direct > Facebook,1
+608,Facebook,1
+609,Facebook,0
+610,Referral > Facebook,0
+611,Referral > Facebook > Google > Facebook,0
+612,Facebook > Facebook > Google > Google > Facebook,1
+613,Facebook,1
+614,Facebook > Email > Google > Referral,1
+615,Google > Facebook > Direct > Referral,1
+616,Direct > Facebook > Facebook > Google > Facebook,0
+617,Facebook,1
+618,Google > Direct,1
+619,Email,0
+620,Google,0
+621,Facebook > Direct,1
+622,Facebook > Facebook > Facebook,0
+623,Google > Referral > Google,1
+624,Facebook > Facebook > Email,1
+625,Google > Direct > Direct > Google > Google,0
+626,Direct > Facebook > Email,0
+627,Facebook > Email > Google,1
+628,Email,0
+629,Referral,1
+630,Referral > Facebook > Google > Google > Google,1
+631,Facebook,1
+632,Google > Google > Direct > Facebook,1
+633,Google > Facebook > Email,0
+634,Google > Email > Email,1
+635,Facebook > Google > Facebook > Google > Email,0
+636,Email > Referral > Direct > Google,1
+637,Google > Google,1
+638,Facebook > Direct > Facebook > Facebook > Facebook,0
+639,Google > Google > Google,0
+640,Referral > Google > Facebook > Direct,0
+641,Facebook > Facebook > Facebook,1
+642,Google > Google > Facebook > Facebook,1
+643,Google > Google > Facebook > Google > Google,0
+644,Email > Email > Facebook > Google > Google,1
+645,Facebook,1
+646,Email > Facebook > Email > Facebook > Email,0
+647,Referral,1
+648,Direct > Facebook,1
+649,Referral > Google,1
+650,Facebook,1
+651,Google > Facebook,1
+652,Email > Facebook > Google > Email > Facebook,1
+653,Google > Referral > Google > Referral,0
+654,Referral > Google > Email > Direct,1
+655,Google > Facebook,1
+656,Email,0
+657,Facebook > Direct,1
+658,Referral > Facebook,1
+659,Direct > Facebook > Google > Facebook > Google,1
+660,Facebook > Direct > Email > Facebook > Facebook,1
+661,Facebook > Email,1
+662,Referral > Email > Facebook > Direct,0
+663,Facebook > Facebook,0
+664,Google > Facebook,1
+665,Facebook > Referral,0
+666,Facebook,1
+667,Email > Direct > Google,1
+668,Email > Direct > Email,1
+669,Facebook > Google,0
+670,Google > Facebook > Email > Google > Facebook,0
+671,Google > Facebook > Facebook > Google > Direct,1
+672,Facebook > Email > Google > Referral > Email,0
+673,Facebook > Email > Direct,0
+674,Email > Google,1
+675,Google > Facebook,0
+676,Facebook > Facebook > Facebook > Facebook,0
+677,Facebook > Email > Facebook > Referral,1
+678,Google > Google > Referral > Google > Email,0
+679,Referral,0
+680,Google > Facebook > Referral,1
+681,Google > Referral > Google > Email,1
+682,Email > Facebook > Facebook > Direct,1
+683,Facebook > Email > Facebook > Google,0
+684,Referral,0
+685,Google > Google > Email > Facebook,1
+686,Direct > Google > Google > Direct,0
+687,Facebook,1
+688,Facebook > Google,0
+689,Facebook > Referral > Google > Facebook,1
+690,Facebook,1
+691,Referral,1
+692,Google > Facebook,1
+693,Facebook > Facebook,1
+694,Facebook > Direct,1
+695,Facebook > Email > Facebook,1
+696,Google > Facebook > Facebook > Referral,1
+697,Referral,1
+698,Google > Google,1
+699,Direct > Email > Facebook > Facebook > Facebook,1
+700,Email > Google > Google > Email,0
+701,Facebook > Facebook > Direct > Direct,1
+702,Google > Google,1
+703,Email > Facebook,1
+704,Referral > Google > Facebook > Google,1
+705,Google,1
+706,Direct > Direct > Email,1
+707,Referral > Facebook > Google > Direct > Facebook,0
+708,Google,1
+709,Google > Facebook,0
+710,Facebook,1
+711,Facebook > Facebook > Google > Direct > Google,1
+712,Google > Email > Facebook > Google > Email,1
+713,Facebook > Facebook,1
+714,Referral > Facebook > Direct,1
+715,Referral > Google,1
+716,Facebook,1
+717,Referral > Google,1
+718,Google > Referral,0
+719,Google > Google,1
+720,Google,1
+721,Facebook > Facebook,1
+722,Email > Facebook,1
+723,Google > Google > Email > Direct,0
+724,Direct,1
+725,Google > Facebook > Google,0
+726,Direct,1
+727,Google > Google > Google > Referral,1
+728,Facebook > Email,1
+729,Facebook > Facebook,0
+730,Google,0
+731,Google > Facebook > Referral,1
+732,Direct > Facebook > Referral > Google > Email,1
+733,Google > Facebook > Direct > Facebook > Direct,1
+734,Direct > Facebook > Facebook,1
+735,Google > Email,1
+736,Google > Google > Google > Email,1
+737,Referral > Direct,0
+738,Direct > Google > Direct > Email,1
+739,Direct,0
+740,Google > Email > Facebook > Facebook > Google,0
+741,Email > Direct > Google,0
+742,Google > Facebook > Referral,1
+743,Google > Facebook,1
+744,Google > Email,0
+745,Facebook > Google,1
+746,Facebook,0
+747,Facebook > Referral > Google > Google,1
+748,Google > Facebook > Google > Facebook > Email,1
+749,Google > Google > Email,0
+750,Google > Facebook > Google > Facebook > Facebook,1
+751,Email > Facebook > Facebook,1
+752,Facebook,1
+753,Email > Facebook > Referral,1
+754,Facebook,0
+755,Referral > Facebook > Referral > Facebook > Google,1
+756,Referral > Facebook > Google,0
+757,Email > Google,0
+758,Email > Email > Email > Facebook,1
+759,Google > Facebook > Facebook > Facebook > Facebook,1
+760,Google,1
+761,Facebook,1
+762,Google > Referral,1
+763,Google > Facebook > Email > Direct,1
+764,Email,1
+765,Google > Email > Google > Direct > Referral,0
+766,Google > Facebook > Google > Facebook > Facebook,1
+767,Referral > Email > Email,1
+768,Facebook > Facebook > Facebook,1
+769,Referral > Google > Referral > Facebook > Email,0
+770,Facebook > Facebook > Facebook,1
+771,Google,0
+772,Facebook > Google > Facebook,0
+773,Referral > Facebook > Facebook > Facebook,1
+774,Facebook > Facebook > Google,1
+775,Google,0
+776,Facebook > Google > Facebook > Email > Facebook,1
+777,Facebook > Facebook > Google,1
+778,Referral > Google > Facebook > Google,1
+779,Facebook > Email > Facebook > Google > Facebook,1
+780,Direct > Google > Facebook,0
+781,Google > Google > Facebook,0
+782,Facebook > Google > Facebook,1
+783,Facebook > Email > Referral > Google > Email,0
+784,Facebook > Google > Email > Facebook > Google,1
+785,Referral > Direct > Facebook > Email,1
+786,Email > Referral > Email > Google > Facebook,1
+787,Direct > Google > Facebook > Google > Facebook,0
+788,Facebook > Email > Google > Facebook,1
+789,Facebook,1
+790,Facebook > Google > Facebook > Google > Google,1
+791,Google > Direct > Google > Facebook > Email,1
+792,Email > Google,1
+793,Facebook > Facebook > Facebook > Facebook > Facebook,1
+794,Google,0
+795,Direct > Referral,1
+796,Facebook > Referral,0
+797,Google > Referral,0
+798,Email > Facebook > Google > Email,0
+799,Google > Facebook > Google > Google,1
+800,Facebook > Google > Facebook,1
+801,Google > Facebook > Facebook,0
+802,Google > Google > Facebook,0
+803,Google,1
+804,Email,1
+805,Facebook > Facebook > Google > Google > Google,1
+806,Referral > Email > Email > Google > Referral,1
+807,Google > Facebook > Google > Direct,1
+808,Google > Direct > Google,1
+809,Facebook > Email,0
+810,Google > Referral > Facebook,1
+811,Google > Direct,1
+812,Facebook,0
+813,Google > Facebook > Facebook > Facebook,1
+814,Facebook > Google > Facebook,0
+815,Facebook > Google > Facebook > Google > Email,0
+816,Facebook > Referral,1
+817,Referral > Email > Direct > Facebook > Google,0
+818,Email > Facebook > Email > Referral,1
+819,Google,1
+820,Email,1
+821,Email > Google > Direct > Facebook,1
+822,Facebook,0
+823,Google > Facebook > Facebook,1
+824,Facebook,0
+825,Facebook,0
+826,Google > Email > Referral,0
+827,Facebook > Google > Facebook,1
+828,Referral > Facebook > Direct > Google,1
+829,Google > Google,1
+830,Facebook > Facebook > Google > Facebook > Direct,1
+831,Facebook,0
+832,Referral > Google,0
+833,Facebook > Direct > Facebook,1
+834,Google > Direct > Google,0
+835,Email > Google > Facebook,1
+836,Google > Google > Facebook > Facebook > Google,0
+837,Email > Email,1
+838,Facebook > Facebook,0
+839,Facebook > Google,1
+840,Email > Direct > Email,0
+841,Google > Facebook > Facebook > Facebook > Facebook,1
+842,Referral > Google > Google,0
+843,Google > Google > Google > Google,0
+844,Google > Facebook > Google > Google > Facebook,1
+845,Direct > Facebook > Facebook,1
+846,Google > Direct,0
+847,Google > Referral > Facebook > Google > Facebook,1
+848,Facebook > Referral > Google > Facebook > Referral,1
+849,Facebook,0
+850,Email > Google > Referral > Direct,0
+851,Facebook > Google,1
+852,Email > Facebook,0
+853,Facebook > Facebook > Facebook,1
+854,Google > Google,0
+855,Referral > Google > Google,1
+856,Email > Facebook > Facebook,0
+857,Google > Facebook > Facebook > Google,0
+858,Facebook,0
+859,Google > Facebook > Referral > Facebook > Referral,1
+860,Google > Facebook,0
+861,Google > Google > Referral > Google,1
+862,Facebook > Referral > Facebook,1
+863,Google > Facebook > Facebook > Facebook,0
+864,Facebook > Facebook > Google > Email > Email,1
+865,Direct > Email > Facebook > Email,1
+866,Google > Google > Facebook,1
+867,Facebook > Referral > Direct > Email,0
+868,Google > Facebook > Facebook > Email,0
+869,Google > Facebook > Facebook > Email > Facebook,0
+870,Google,0
+871,Google > Direct > Referral > Referral > Email,0
+872,Facebook,0
+873,Email > Email > Google > Facebook,1
+874,Email > Referral,1
+875,Google > Google,1
+876,Referral,0
+877,Facebook > Direct > Facebook > Google > Email,0
+878,Direct,1
+879,Email > Facebook,0
+880,Google > Google > Direct,1
+881,Facebook > Facebook > Email > Referral,1
+882,Google > Direct > Referral > Facebook,1
+883,Email > Referral > Facebook > Facebook > Facebook,0
+884,Facebook > Facebook > Referral > Facebook,0
+885,Facebook > Facebook > Referral,1
+886,Facebook > Facebook > Facebook,1
+887,Facebook > Google > Google > Direct,1
+888,Facebook,1
+889,Direct,0
+890,Referral,0
+891,Google > Google > Direct,1
+892,Email > Facebook > Direct > Facebook > Google,1
+893,Email > Facebook > Direct > Email,0
+894,Referral > Google > Email > Facebook,0
+895,Google > Facebook,0
+896,Facebook > Google > Google,1
+897,Google > Facebook > Facebook > Google,0
+898,Email > Email > Facebook,0
+899,Facebook > Google > Google,0
+900,Direct > Facebook > Direct > Facebook,0
+901,Email > Referral > Email > Email,1
+902,Facebook > Direct > Facebook > Facebook > Google,0
+903,Google > Facebook > Google > Facebook > Google,0
+904,Direct > Email > Google > Google > Email,1
+905,Email > Facebook > Email,1
+906,Google > Facebook > Google > Google,1
+907,Referral > Email > Referral,1
+908,Facebook,1
+909,Facebook > Referral,0
+910,Facebook > Email > Facebook > Direct > Google,0
+911,Facebook > Facebook > Facebook,1
+912,Facebook > Email > Direct > Facebook,1
+913,Google > Google,1
+914,Google > Email > Facebook > Facebook,1
+915,Email > Email > Google,0
+916,Google > Referral > Google > Google > Google,1
+917,Facebook > Email > Direct > Direct,1
+918,Facebook,0
+919,Direct > Google,1
+920,Direct > Direct > Facebook > Google > Referral,0
+921,Facebook,0
+922,Referral > Google > Facebook > Facebook > Google,0
+923,Google > Facebook > Facebook > Facebook > Referral,0
+924,Google,0
+925,Facebook > Facebook > Google > Google > Email,1
+926,Facebook > Facebook,0
+927,Email > Facebook > Facebook > Google,0
+928,Google > Google > Google,1
+929,Facebook > Google > Referral,0
+930,Facebook > Facebook,1
+931,Email > Email > Direct > Google,0
+932,Google > Google > Facebook,1
+933,Facebook,1
+934,Email,0
+935,Facebook > Google > Facebook,0
+936,Email,0
+937,Referral > Google > Direct,0
+938,Referral > Google > Direct > Facebook,1
+939,Facebook,1
+940,Email > Google,1
+941,Facebook > Google > Email > Google > Direct,1
+942,Referral > Email > Google,1
+943,Facebook > Google > Google > Google,1
+944,Email > Google > Direct > Referral > Google,0
+945,Google > Direct > Google > Referral > Google,1
+946,Facebook > Google,1
+947,Direct > Facebook > Email > Google,1
+948,Google > Direct > Facebook,0
+949,Facebook > Direct,1
+950,Google > Email > Referral,1
+951,Referral > Email > Google > Direct > Google,0
+952,Google > Email > Direct > Facebook,0
+953,Google > Direct,1
+954,Google > Facebook > Facebook,0
+955,Referral > Facebook > Google > Referral > Google,0
+956,Referral > Direct > Facebook > Referral > Facebook,0
+957,Google > Google > Facebook > Google > Facebook,1
+958,Direct > Facebook > Facebook > Email > Direct,0
+959,Referral,0
+960,Google > Facebook > Direct > Google,1
+961,Direct > Facebook > Google > Google > Direct,1
+962,Referral > Google,1
+963,Facebook,1
+964,Referral > Google > Referral > Email,0
+965,Google > Facebook > Google > Email > Facebook,1
+966,Facebook > Google > Facebook > Facebook,0
+967,Google,0
+968,Facebook > Google > Google > Facebook,0
+969,Google > Direct > Facebook > Facebook,0
+970,Google,1
+971,Referral > Facebook > Google,0
+972,Google > Google > Referral > Email,0
+973,Facebook,1
+974,Facebook > Direct > Facebook > Google,0
+975,Google > Direct > Facebook > Google > Facebook,1
+976,Google > Google > Direct > Facebook,0
+977,Facebook > Facebook > Referral > Google > Facebook,1
+978,Email > Google > Facebook > Direct > Email,0
+979,Google > Email > Email > Email,1
+980,Google > Email > Email,1
+981,Google > Direct > Facebook > Email,0
+982,Facebook > Email > Referral > Direct,0
+983,Google > Google > Google,1
+984,Facebook > Facebook > Facebook,0
+985,Google > Email,1
+986,Google > Facebook,1
+987,Email > Facebook,1
+988,Email,0
+989,Google,1
+990,Facebook > Google > Google > Facebook,0
+991,Facebook > Facebook > Facebook > Referral > Facebook,0
+992,Facebook,1
+993,Direct,1
+994,Facebook,1
+995,Google > Direct > Referral > Facebook > Google,1
+996,Email > Email,1
+997,Referral,1
+998,Google > Google > Direct,1
+999,Direct > Facebook > Google > Email > Google,0
+1000,Google > Facebook,0

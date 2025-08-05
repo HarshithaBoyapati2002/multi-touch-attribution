@@ -1,0 +1,251 @@
+user_id,touchpoints,converted,predicted_prob
+627,Facebook > Email > Google,1,0.6159776107287022
+858,Facebook,0,0.61476878070926
+180,Google > Google > Facebook > Email,1,0.535041034407729
+666,Facebook,1,0.61476878070926
+134,Referral > Google,0,0.5997811549308872
+693,Facebook > Facebook,1,0.5956282251398007
+929,Facebook > Google > Referral,0,0.6642490641097258
+356,Facebook > Google,0,0.5891044066853413
+173,Email,1,0.5921248742238061
+9,Facebook > Email > Direct,1,0.6171393119033707
+630,Referral > Facebook > Google > Google > Google,1,0.6151625533589499
+924,Google,0,0.6055154395546862
+128,Facebook > Referral > Google,1,0.5811361751995757
+653,Google > Referral > Google > Referral,0,0.6878344751697998
+566,Google > Direct > Facebook,0,0.5433581872689078
+741,Email > Direct > Google,0,0.6186106339302943
+592,Facebook > Email > Facebook > Facebook > Facebook,1,0.5840171868342614
+221,Facebook > Direct,1,0.5902933305135665
+977,Facebook > Facebook > Referral > Google > Facebook,1,0.5858056576315503
+530,Referral > Facebook,1,0.606248760280913
+403,Email > Email > Google > Direct > Referral,1,0.71461891703737
+126,Email > Google > Email > Referral,1,0.781065887251002
+526,Referral > Facebook > Facebook > Google,0,0.5607760778528262
+299,Google > Facebook > Google > Referral,1,0.6775901777710454
+991,Facebook > Facebook > Facebook > Referral > Facebook,0,0.5484019403232566
+660,Facebook > Direct > Email > Facebook > Facebook,1,0.5163547366529968
+80,Google,1,0.6055154395546862
+397,Email,1,0.5921248742238061
+593,Direct > Facebook > Referral > Facebook > Direct,0,0.6188702645437932
+706,Direct > Direct > Email,1,0.49158214625091173
+704,Referral > Google > Facebook > Google,1,0.5979063642357371
+350,Facebook > Facebook > Google > Facebook,1,0.5937471573086661
+478,Email > Facebook > Facebook > Referral,1,0.7164836910563938
+546,Email > Google,1,0.6979637072505174
+600,Referral > Facebook > Google,1,0.5804041850509644
+573,Facebook > Facebook > Email > Facebook,1,0.6033413354103423
+327,Facebook > Google > Google > Google,0,0.6236094446588617
+772,Facebook > Google > Facebook,0,0.6129188879220647
+884,Facebook > Facebook > Referral > Facebook,0,0.5681571877177092
+951,Referral > Email > Google > Direct > Google,0,0.5585182179839474
+153,Facebook > Referral > Email > Direct > Facebook,0,0.5281546278440886
+380,Facebook,1,0.61476878070926
+785,Referral > Direct > Facebook > Email,1,0.40560849479692995
+945,Google > Direct > Google > Referral > Google,1,0.5464514219377403
+810,Google > Referral > Facebook,1,0.6212857344026883
+690,Facebook,1,0.61476878070926
+707,Referral > Facebook > Google > Direct > Facebook,0,0.5174434714081343
+581,Google > Facebook > Facebook,1,0.6100954888666985
+55,Facebook > Google,1,0.5891044066853413
+782,Facebook > Google > Facebook,1,0.6129188879220647
+920,Direct > Direct > Facebook > Google > Referral,0,0.6366482943568622
+803,Google,1,0.6055154395546862
+133,Facebook > Google > Google,1,0.6064897285514147
+35,Facebook > Email > Email > Facebook > Referral,1,0.6801239896177164
+514,Google,1,0.6055154395546862
+918,Facebook,0,0.61476878070926
+849,Facebook,0,0.61476878070926
+58,Email > Direct,0,0.6989985875042719
+745,Facebook > Google,1,0.5891044066853413
+277,Direct,1,0.7372621117873718
+458,Facebook > Direct > Email,1,0.41427549355557214
+303,Facebook > Direct > Referral > Facebook > Email,1,0.3871604619217848
+777,Facebook > Facebook > Google,1,0.5695814706753737
+420,Direct > Google > Facebook > Google,1,0.6604059696044727
+245,Google > Facebook,0,0.628977814692244
+433,Facebook > Facebook > Email > Email > Facebook,0,0.6298684389211259
+957,Google > Google > Facebook > Google > Facebook,1,0.6439033163714144
+59,Facebook > Facebook,0,0.5956282251398007
+912,Facebook > Email > Direct > Facebook,1,0.536326580424194
+29,Facebook,1,0.61476878070926
+361,Email,1,0.5921248742238061
+703,Email > Facebook,1,0.703628679377952
+427,Email > Google > Google > Google,1,0.727554954841162
+26,Referral,1,0.6653182241586078
+108,Direct > Facebook > Facebook > Google > Referral,1,0.6973457544006837
+807,Google > Facebook > Google > Direct,1,0.6219718295591251
+475,Facebook,1,0.61476878070926
+351,Facebook > Direct,0,0.5902933305135665
+890,Referral,0,0.6653182241586078
+163,Referral > Google > Referral,1,0.6740535845668446
+434,Google > Facebook > Referral > Referral,1,0.6542057122716286
+159,Email,1,0.5921248742238061
+511,Facebook,0,0.61476878070926
+868,Google > Facebook > Facebook > Email,0,0.4969893952924695
+512,Google > Google > Google > Email,0,0.5726891013185309
+190,Referral,1,0.6653182241586078
+261,Referral > Facebook > Email,0,0.49295418548074876
+92,Google > Referral > Google,1,0.6149082305147237
+773,Referral > Facebook > Facebook > Facebook,1,0.5674193994886255
+694,Facebook > Direct,1,0.5902933305135665
+798,Email > Facebook > Google > Email,0,0.6170859593857305
+985,Google > Email,1,0.5369819519697223
+436,Referral > Google > Facebook,1,0.6233724496248378
+69,Facebook,1,0.61476878070926
+765,Google > Email > Google > Direct > Referral,0,0.6413251879322387
+396,Facebook,0,0.61476878070926
+716,Facebook,1,0.61476878070926
+147,Facebook,0,0.61476878070926
+41,Google,0,0.6055154395546862
+422,Google,0,0.6055154395546862
+594,Direct,0,0.7372621117873718
+39,Facebook > Facebook > Google,0,0.5695814706753737
+676,Facebook > Facebook > Facebook > Facebook,0,0.5565176751085664
+539,Facebook > Email > Google,1,0.6159776107287022
+160,Facebook > Facebook > Google,0,0.5695814706753737
+747,Facebook > Referral > Google > Google,1,0.5986289361593392
+19,Facebook > Google > Facebook > Direct,1,0.5884045949053327
+561,Facebook > Google > Facebook > Facebook > Facebook,1,0.5742854030211713
+461,Email > Facebook > Google,0,0.6808105833789331
+181,Facebook > Referral > Direct > Facebook,0,0.500123070794199
+280,Google > Direct > Direct,1,0.5378687337743404
+256,Facebook > Email > Direct > Email,1,0.4417475104448993
+115,Email > Email > Google > Referral,1,0.781065887251002
+552,Facebook,0,0.61476878070926
+882,Google > Direct > Referral > Facebook,1,0.5352027627964947
+893,Email > Facebook > Direct > Email,0,0.5127264452648992
+678,Google > Google > Referral > Google > Email,0,0.5646377929401915
+875,Google > Google,1,0.6226511699431486
+293,Google > Direct > Email,1,0.4487391788359627
+764,Email,1,0.5921248742238061
+1000,Google > Facebook,0,0.628977814692244
+551,Email > Facebook > Facebook > Referral > Facebook,1,0.6618549759905121
+608,Facebook,1,0.61476878070926
+818,Email > Facebook > Email > Referral,1,0.7538870218191591
+804,Email,1,0.5921248742238061
+57,Direct > Google > Google > Google > Google,1,0.7088606765173612
+154,Google > Google,0,0.6226511699431486
+536,Google > Email > Google,1,0.6486389430418651
+74,Google > Google > Referral > Facebook > Facebook,1,0.6194477643393208
+385,Referral,1,0.6653182241586078
+635,Facebook > Google > Facebook > Google > Email,0,0.5180318032579052
+661,Facebook > Email,1,0.5019115718543491
+149,Google > Email,1,0.5369819519697223
+435,Direct > Direct > Facebook > Google > Direct,0,0.5783620467629357
+688,Facebook > Google,0,0.5891044066853413
+973,Facebook,1,0.61476878070926
+725,Google > Facebook > Google,0,0.6036497597040735
+323,Facebook,1,0.61476878070926
+563,Google > Google > Facebook > Facebook > Email,1,0.5150638848861313
+87,Facebook > Facebook,1,0.5956282251398007
+836,Google > Google > Facebook > Facebook > Google,0,0.6017810591299378
+289,Google > Facebook,1,0.628977814692244
+297,Email > Facebook,1,0.703628679377952
+817,Referral > Email > Direct > Facebook > Google,0,0.5206666261105444
+559,Google,0,0.6055154395546862
+638,Facebook > Direct > Facebook > Facebook > Facebook,0,0.46831160472428757
+426,Facebook > Google > Google,1,0.6064897285514147
+347,Email,1,0.5921248742238061
+421,Google > Email > Google,1,0.6486389430418651
+587,Google,1,0.6055154395546862
+233,Facebook > Google > Facebook > Direct,0,0.5884045949053327
+152,Google > Google > Facebook,1,0.6456907307818925
+846,Google > Direct,0,0.6238050124635736
+175,Google > Facebook,0,0.628977814692244
+671,Google > Facebook > Facebook > Google > Direct,1,0.602958024442369
+580,Facebook > Direct > Facebook > Email,1,0.39497701748635683
+604,Google > Facebook,1,0.628977814692244
+248,Google > Email > Facebook,1,0.654771456037574
+754,Facebook,0,0.61476878070926
+148,Facebook,1,0.61476878070926
+577,Facebook > Google > Email,0,0.5199800224358002
+930,Facebook > Facebook,1,0.5956282251398007
+735,Google > Email,1,0.5369819519697223
+363,Facebook > Facebook > Facebook > Google,0,0.5498397550726527
+778,Referral > Google > Facebook > Google,1,0.5979063642357371
+582,Google > Google > Facebook > Google > Facebook,1,0.6439033163714144
+976,Google > Google > Direct > Facebook,0,0.5612374718415261
+655,Google > Facebook,1,0.628977814692244
+744,Google > Email,0,0.5369819519697223
+541,Google > Direct > Email > Facebook,1,0.571044737669551
+814,Facebook > Google > Facebook,0,0.6129188879220647
+847,Google > Referral > Facebook > Google > Facebook,1,0.6194477643393208
+632,Google > Google > Direct > Facebook,1,0.5612374718415261
+296,Direct > Email > Google > Email,0,0.6235988694967758
+295,Google > Facebook > Facebook > Email > Email,0,0.5250297902336084
+442,Email > Google,1,0.6979637072505174
+886,Facebook > Facebook > Facebook,1,0.5761922627095902
+164,Google > Google > Email,0,0.5549063856896252
+758,Email > Email > Email > Facebook,1,0.748217597481253
+967,Google,0,0.6055154395546862
+288,Facebook,0,0.61476878070926
+2,Google > Facebook > Email > Facebook,0,0.6364430769912822
+998,Google > Google > Direct,1,0.6406178033088433
+346,Email > Referral > Email > Facebook > Google,1,0.69781610713844
+405,Google > Referral > Facebook > Referral,0,0.6542057122716286
+158,Facebook,0,0.61476878070926
+446,Facebook > Facebook > Google > Facebook,0,0.5937471573086661
+521,Referral > Facebook > Direct > Email > Direct,0,0.5218928610756008
+410,Facebook > Email,1,0.5019115718543491
+982,Facebook > Email > Referral > Direct,0,0.6093542305699693
+495,Email > Google > Facebook > Facebook,1,0.7019986533722978
+993,Direct,1,0.7372621117873718
+917,Facebook > Email > Direct > Direct,1,0.5308255862676564
+68,Referral > Referral > Referral > Facebook,1,0.5904729795045154
+842,Referral > Google > Google,0,0.6170084237000458
+444,Facebook > Google,1,0.5891044066853413
+329,Facebook > Referral > Email,1,0.4937056551937952
+729,Facebook > Facebook,0,0.5956282251398007
+927,Email > Facebook > Facebook > Google,0,0.663153445514831
+805,Facebook > Facebook > Google > Google > Google,1,0.6046256478193571
+184,Facebook > Google > Referral,1,0.6642490641097258
+589,Direct > Email > Email > Facebook > Facebook,0,0.6993692770043354
+123,Facebook > Facebook > Direct > Facebook,0,0.4883013378341917
+891,Google > Google > Direct,1,0.6406178033088433
+850,Email > Google > Referral > Direct,0,0.7072416905309898
+227,Email > Direct > Google > Facebook > Google,1,0.6167676893614071
+701,Facebook > Facebook > Direct > Direct,1,0.4827800456783005
+583,Facebook > Google > Google > Facebook > Referral,1,0.6625063371584223
+237,Email > Google,1,0.6979637072505174
+879,Email > Facebook,0,0.703628679377952
+143,Email > Referral > Facebook,1,0.6967380600454213
+719,Google > Google,1,0.6226511699431486
+926,Facebook > Facebook,0,0.5956282251398007
+662,Referral > Email > Facebook > Direct,0,0.6086383438907534
+914,Google > Email > Facebook > Facebook,1,0.6364430769912822
+272,Google > Referral > Google,1,0.6149082305147237
+453,Email > Google > Email > Google,1,0.7353973597856699
+624,Facebook > Facebook > Email,1,0.48188938073367293
+83,Google > Google > Facebook,1,0.6456907307818925
+344,Facebook > Google > Direct > Google,0,0.5196438686927052
+642,Google > Google > Facebook > Facebook,1,0.6271547726280601
+38,Google > Facebook > Email,1,0.5170129156556246
+192,Facebook > Facebook > Google > Direct > Email,1,0.4123830788652255
+282,Email > Referral > Google > Google > Google,0,0.7210000445340751
+520,Facebook > Email > Google > Referral > Google,0,0.6252754549794582
+208,Facebook > Referral > Google > Google > Facebook,0,0.6222453729353089
+681,Google > Referral > Google > Email,1,0.5467851774885609
+856,Email > Facebook > Facebook,0,0.6866528425497124
+24,Referral > Google > Referral,0,0.6740535845668446
+140,Facebook > Email > Email > Referral > Email,1,0.5496637635407546
+983,Google > Google > Google,1,0.639485725858357
+101,Google > Facebook,0,0.628977814692244
+114,Facebook > Facebook > Google > Facebook > Facebook,1,0.5742854030211713
+961,Direct > Facebook > Google > Google > Direct,1,0.677506040572514
+61,Google,1,0.6055154395546862
+432,Facebook > Google > Google > Email > Facebook,0,0.6556932667654161
+357,Facebook > Facebook > Facebook,0,0.5761922627095902
+189,Facebook > Email,0,0.5019115718543491
+291,Facebook > Google > Email > Facebook > Referral,1,0.6713754330628068
+451,Google > Direct,1,0.6238050124635736
+406,Email,1,0.5921248742238061
+482,Facebook > Direct > Google > Facebook > Facebook,0,0.5063779426265216
+714,Referral > Facebook > Direct,1,0.5816004035609754
+86,Referral > Google > Facebook > Facebook > Google,1,0.5785024132577392
+257,Facebook > Facebook,0,0.5956282251398007
+631,Facebook,1,0.61476878070926
+79,Facebook > Facebook > Facebook > Facebook > Email,1,0.44208234889835235
+229,Facebook > Facebook > Email > Facebook,1,0.6033413354103423
+177,Direct > Facebook > Email,1,0.5597554386248198
+454,Facebook > Facebook > Facebook > Google,1,0.5498397550726527
